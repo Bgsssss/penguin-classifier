@@ -1,0 +1,4 @@
+Algoritma,Accuracy,F1-Score,CV Score 5-Fold,Status
+Logistic Regression,0.9855072463768116,0.9828560296123126,0.9969 ± 0.0061,Best Model (Selected)
+Random Forest,1.0,1.0,0.9786 ± 0.0225,Tuned with GridSearchCV
+Support Vector Machine (SVC),0.9855072463768116,0.9828560296123126,0.9969 ± 0.0061,Tuned with GridSearchCV

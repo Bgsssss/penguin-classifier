@@ -1,0 +1,38 @@
+Logistic Regression
+Parameter: {'model__C': 10}
+F1 weighted: 0.9856
+              precision    recall  f1-score   support
+
+      Adelie     1.0000    0.9667    0.9831        30
+   Chinstrap     0.9333    1.0000    0.9655        14
+      Gentoo     1.0000    1.0000    1.0000        25
+
+    accuracy                         0.9855        69
+   macro avg     0.9778    0.9889    0.9829        69
+weighted avg     0.9865    0.9855    0.9856        69
+
+Random Forest
+Parameter: {'model__max_depth': None, 'model__min_samples_leaf': 1, 'model__n_estimators': 100}
+F1 weighted: 1.0000
+              precision    recall  f1-score   support
+
+      Adelie     1.0000    1.0000    1.0000        30
+   Chinstrap     1.0000    1.0000    1.0000        14
+      Gentoo     1.0000    1.0000    1.0000        25
+
+    accuracy                         1.0000        69
+   macro avg     1.0000    1.0000    1.0000        69
+weighted avg     1.0000    1.0000    1.0000        69
+
+Support Vector Machine (SVC)
+Parameter: {'model__C': 1, 'model__gamma': 'scale', 'model__kernel': 'linear'}
+F1 weighted: 0.9856
+              precision    recall  f1-score   support
+
+      Adelie     1.0000    0.9667    0.9831        30
+   Chinstrap     0.9333    1.0000    0.9655        14
+      Gentoo     1.0000    1.0000    1.0000        25
+
+    accuracy                         0.9855        69
+   macro avg     0.9778    0.9889    0.9829        69
+weighted avg     0.9865    0.9855    0.9856        69
